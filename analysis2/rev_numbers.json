@@ -1,0 +1,173 @@
+{
+ "E4": {
+  "M2_change": 242.2526885986328,
+  "M2_change_ci": [
+   135.31541498184205,
+   358.3446277523041
+  ],
+  "Prop_change": -192.90061683654784,
+  "Prop_change_ci": [
+   -327.3057794952392,
+   -60.767550640106194
+  ],
+  "interaction": 435.15330543518064,
+  "interaction_ci": [
+   264.48211399078366,
+   612.6065690040589
+  ],
+  "adv_g1": 131.02721939086916,
+  "adv_g1_ci": [
+   -22.662642364501952,
+   278.9776126384735
+  ],
+  "adv_g3": 566.1805248260497,
+  "adv_g3_ci": [
+   439.80237186431873,
+   688.7179360389708
+  ],
+  "pred_adv": 163.74634029716253,
+  "ratio_g3": 3.4576682678743245,
+  "ratio_ci": [
+   2.6858760389159047,
+   4.206005061176352
+  ],
+  "frac_groups_M2_up": 0.7,
+  "frac_groups_P_down": 0.6
+ },
+ "E4_components": [
+  {
+   "m": "M2",
+   "game": 1,
+   "surplus": 900.39,
+   "offers": 3052.715,
+   "ret_frac_incl": 0.608,
+   "active": 2.455,
+   "depleted": 0.15,
+   "mean_pool": 123.941
+  },
+  {
+   "m": "M2",
+   "game": 2,
+   "surplus": 1066.022,
+   "offers": 3757.372,
+   "ret_frac_incl": 0.633,
+   "active": 2.933,
+   "depleted": 0.1,
+   "mean_pool": 151.184
+  },
+  {
+   "m": "M2",
+   "game": 3,
+   "surplus": 1142.643,
+   "offers": 4152.193,
+   "ret_frac_incl": 0.669,
+   "active": 3.213,
+   "depleted": 0.0,
+   "mean_pool": 166.545
+  },
+  {
+   "m": "Prop",
+   "game": 1,
+   "surplus": 769.363,
+   "offers": 3310.588,
+   "ret_frac_incl": 0.69,
+   "active": 2.55,
+   "depleted": 0.15,
+   "mean_pool": 132.425
+  },
+  {
+   "m": "Prop",
+   "game": 2,
+   "surplus": 657.142,
+   "offers": 4185.792,
+   "ret_frac_incl": 0.79,
+   "active": 2.78,
+   "depleted": 0.125,
+   "mean_pool": 167.433
+  },
+  {
+   "m": "Prop",
+   "game": 3,
+   "surplus": 576.463,
+   "offers": 4477.263,
+   "ret_frac_incl": 0.822,
+   "active": 2.867,
+   "depleted": 0.125,
+   "mean_pool": 179.092
+  }
+ ],
+ "lamstar_E2": {
+  "human": 0.3312624664799315,
+  "human_ci_excl_dominance": [
+   0.038767622788865544,
+   1.9879697206583407
+  ],
+  "frac_boot_alt_dominates": 0.36525,
+  "sims": {
+   "Structural MNL": 0.7818992416269787,
+   "Gradient boosting": 1.1561884505922089,
+   "GRU clone (val-NLL select)": 1.5110723549144818,
+   "GRU clone (paper-rule select)": 1.3981020362950307,
+   "Markov (offer-blind)": -0.07002096908293447,
+   "Published clones": 1.4077127649651346
+  }
+ },
+ "cap_agreement_E2": {
+  "Structural MNL": 0.9615384615384616,
+  "Gradient boosting": 0.9615384615384616,
+  "GRU clone (val-NLL select)": 0.9615384615384616,
+  "GRU clone (paper-rule select)": 0.9230769230769231,
+  "Markov (offer-blind)": 0.5,
+  "Published clones": 0.9615384615384616
+ },
+ "lam_agreement_E2": {
+  "Structural MNL": 0.5714285714285714,
+  "Gradient boosting": 0.3333333333333333,
+  "GRU clone (val-NLL select)": 0.3333333333333333,
+  "GRU clone (paper-rule select)": 0.3333333333333333,
+  "Markov (offer-blind)": 0.6666666666666666,
+  "Published clones": 0.3333333333333333
+ },
+ "lamstar_E3": {
+  "human": 0.88153830463691,
+  "human_ci_excl_dominance": [
+   0.13248975389855402,
+   1.7382758265024743
+  ],
+  "frac_boot_alt_dominates": 0.05075,
+  "sims": {
+   "Structural MNL": -0.01793633745748593,
+   "Gradient boosting": 0.806387474178204,
+   "GRU clone (val-NLL select)": 1.0705261182412917,
+   "GRU clone (paper-rule select)": 0.9132779396464195,
+   "Markov (offer-blind)": -0.2269373115618951,
+   "Published clones": 1.1414649667996475
+  }
+ },
+ "cap_agreement_E3": {
+  "Structural MNL": 0.5384615384615384,
+  "Gradient boosting": 1.0,
+  "GRU clone (val-NLL select)": 0.9230769230769231,
+  "GRU clone (paper-rule select)": 0.8461538461538461,
+  "Markov (offer-blind)": 0.5384615384615384,
+  "Published clones": 0.9230769230769231
+ },
+ "lam_agreement_E3": {
+  "Structural MNL": 0.14285714285714285,
+  "Gradient boosting": 0.9523809523809523,
+  "GRU clone (val-NLL select)": 0.8571428571428571,
+  "GRU clone (paper-rule select)": 0.9523809523809523,
+  "Markov (offer-blind)": 0.14285714285714285,
+  "Published clones": 0.8571428571428571
+ },
+ "mixed_vs_homog_T1": {
+  "homog_mae_pct": 8.60983386227063,
+  "mixed_mae_pct": 6.771401258621897,
+  "mean_abs_diff": 21.143811617578827
+ },
+ "mixed_vs_homog_T2": {
+  "homog_mae_pct": 4.074420875161891,
+  "mixed_mae_pct": 1.4453048631548768,
+  "mean_abs_diff": 36.08011118322614
+ }
+}

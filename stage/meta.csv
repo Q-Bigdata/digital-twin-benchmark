@@ -1,0 +1,681 @@
+lid,cell,exp,mech,game,T
+10197045,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+10274868,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+10274868,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,27
+10274868,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,29
+10489957,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+10726889,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+10781061,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+11095201,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+11283806,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+11664379,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+11664379,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+11664379,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,31
+11825075,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+11902193,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+11938674,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+11973031,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+12526125,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+12731295,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+12872695,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+12951299,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+12992915,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+13009511,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+13285205,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,29
+13285205,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,28
+13285205,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,32
+13383055,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+13443751,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+13701200,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+13951265,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+14045650,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+14490156,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+14508367,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+14606420,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+14652900,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+14989349,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,31
+14989349,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,29
+14989349,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,26
+15175221,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+15992343,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,26
+15992343,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+15992343,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+16064366,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+16366072,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+16546236,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+16562743,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+16964274,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+17017594,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+17030251,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+17341166,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+17903542,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+18008779,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+18089277,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+18376511,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+18446714,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+18754807,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+18817699,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+18823620,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+18992647,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+19039708,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+19165804,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+19165804,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+19165804,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,28
+19247998,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+19273976,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+19679219,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+19958798,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+20532812,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+20541962,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+20858866,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+20931191,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+20953934,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+21063212,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+21171705,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+21705320,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+21705320,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+21705320,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+22011652,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+22045715,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+22073998,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+22126530,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+22198508,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+22224305,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+22263006,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+22486311,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+22894544,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+23062236,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+23095544,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+23254758,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,34
+23254758,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,32
+23254758,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+23277392,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+23425017,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+23591231,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+24038659,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+24174079,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+24212442,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+24480911,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,36
+24480911,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,29
+24480911,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,30
+24627412,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+24632771,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+24718462,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+24769323,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+24809112,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+24858742,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+24858742,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,31
+24858742,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,32
+24881550,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+24971759,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+25763239,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+25940629,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+26165664,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+26185795,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+26192712,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+26595751,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+26610711,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+26663826,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+26686566,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+26715911,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+26932006,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+27184121,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+27475779,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+27555027,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+27699870,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+27708159,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+27975983,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+28195864,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+28232303,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+28483949,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+29439092,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+29637067,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+29818486,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+29829260,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+29829260,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,28
+29829260,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,41
+29840231,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+30043835,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+30283835,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+30365275,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,26
+30365275,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+30365275,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+30377184,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+30383025,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+30429600,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+30519948,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+30604286,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+30775683,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,32
+30775683,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,33
+30775683,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,33
+30843571,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+31470333,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+31470333,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,29
+31470333,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,35
+31754680,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,26
+31754680,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,28
+31754680,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,34
+31966117,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+31981132,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+32674555,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+32679619,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+32806950,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+32883745,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+33612364,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+34197543,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+34303425,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+34349062,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+34380586,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+34405163,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+34408746,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+34761602,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+35368456,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+35580953,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+35775718,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+36289195,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+36303454,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+36644363,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,29
+36644363,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+36644363,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+36860894,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+37049926,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+37416775,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+37465807,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+37562195,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+37685679,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+37989679,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+38102987,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+38625530,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+38625530,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,30
+38625530,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+38710152,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+38797377,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+39146798,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+39337761,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+39337761,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+39337761,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+39406023,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+39583963,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+39641403,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+39682336,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+39697498,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+39770412,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+39797392,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+39799073,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+39932838,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,28
+39932838,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,30
+39932838,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+40001478,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+40084015,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+40800498,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+40896736,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,30
+40896736,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+40896736,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+40927779,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+40960787,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+40975510,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+41159778,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+41174484,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+41227328,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+41481540,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+41481540,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,37
+41481540,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,31
+41735312,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+41744595,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+41813044,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+41967002,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+42202596,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+42243933,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,26
+42243933,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+42243933,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,27
+42414310,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+42444439,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+42641869,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+42792615,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,28
+42792615,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,27
+42792615,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,26
+42819501,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+42940356,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+43001859,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+43001859,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+43001859,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,35
+43297180,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+43430147,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+43487752,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+43823270,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+43823270,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,35
+43823270,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+43891483,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+43891819,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+44081476,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+44352253,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+44362620,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,28
+44362620,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,27
+44362620,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+44381874,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+44480089,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+44634681,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+44648011,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+44780613,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+44781103,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+44974213,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+44974213,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,28
+44974213,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,28
+44979443,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+45150103,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+45152147,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+45185493,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+45345965,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+45406707,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+45673270,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+45794395,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+45794395,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+45794395,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+45795675,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+46096247,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+46270186,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+46771467,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+47040213,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+47205596,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+47786901,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+47817874,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+47841996,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+47878055,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+48224006,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+48425380,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+48518834,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+48812052,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+49067645,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+49278672,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+49307875,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+49408957,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+49418844,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+49432162,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+49665958,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+49685025,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+49880652,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+49987447,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,47
+49987447,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,31
+49987447,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,30
+50116627,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+50147811,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+50185685,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,42
+50185685,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,27
+50185685,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,30
+50251280,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+50375135,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+50375135,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+50375135,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,32
+50471012,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+50471012,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+50471012,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+50508930,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+50977443,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,46
+50977443,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+50977443,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+51230437,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+51271987,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+51271987,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,34
+51271987,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+51291976,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+51294132,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+51348213,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+51524772,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+51853780,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+51984397,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+52021987,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+52160182,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+52160182,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+52160182,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,28
+52269682,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+52331797,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+52350989,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+52402891,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+52453872,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+52456072,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+52888318,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+52888318,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,34
+52888318,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+52951797,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,26
+52951797,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,27
+52951797,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+53180780,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+53212352,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+53258814,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+53258814,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+53258814,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,30
+53675322,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+53872281,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+53975444,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+53988142,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+54043305,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+54385047,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+54385047,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+54385047,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+54428106,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,28
+54428106,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+54428106,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+54745284,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,30
+54745284,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+54745284,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,32
+54816948,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+54905981,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+54905981,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,28
+54905981,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,29
+55303060,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+55363923,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+55540638,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+55730436,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+55872325,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+55878937,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+55935096,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+56052451,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+56191080,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+56254954,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+56394500,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+56394500,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,27
+56394500,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,30
+56399293,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+56717726,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+56833376,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+57287564,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+57318946,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+57404481,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+57446627,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+57457975,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+57748769,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+57837516,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+58475822,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+58710652,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+59151505,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+59680671,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+60420899,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,49
+60420899,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+60420899,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,28
+60480683,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+60557484,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+60630381,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+60720415,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+60733728,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+60855945,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+61070016,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+61379634,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+61454237,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+61556296,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+61582578,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+61691708,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+61799505,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+61875013,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+61948140,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+62233968,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+62373078,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+62410414,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+62533906,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,28
+62533906,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+62533906,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,28
+62605089,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+62805905,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,31
+62805905,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+62805905,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,27
+63041058,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+63137598,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+63504480,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+63752993,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+63832955,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+63845553,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+64056998,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+64095252,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+64095252,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,27
+64095252,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,26
+64122649,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+64291720,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+64357311,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,37
+64357311,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+64357311,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,34
+64806215,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+65001163,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+65596261,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+65676972,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+65845973,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+65845973,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,31
+65845973,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+65998552,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+66350717,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+66904485,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+67088111,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+67088111,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+67088111,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,29
+67092022,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+67188284,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+67188284,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+67188284,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+67430636,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+67521144,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+67646096,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+67875402,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+68155095,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+68503025,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+68655617,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+68836277,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+69384851,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+69390994,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+69641489,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+69867594,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+70094867,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+70141785,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+70166162,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+70367906,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+70560629,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+70577301,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+70848746,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+70848746,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,35
+70848746,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,36
+70986109,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+71045601,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+71430821,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+71519964,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+71525303,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+71526196,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+71792358,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+72141088,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,47
+72141088,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+72141088,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+72433781,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+72458866,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+72458866,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+72458866,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,30
+72808628,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+73678643,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+73876100,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+73898253,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+73898253,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,30
+73898253,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+73953894,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+74380517,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+74707353,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+74707353,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+74707353,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,29
+74888794,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,26
+74888794,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,38
+74888794,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+74929041,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+75126933,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,38
+75126933,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,31
+75126933,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+75252625,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,34
+75252625,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+75252625,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,33
+75485306,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+75566669,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+75670883,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+75741657,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,32
+75741657,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,29
+75741657,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+76225895,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+76237950,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+76356479,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+76475178,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+76475178,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+76475178,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,27
+76520283,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+76820131,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+77063409,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,35
+77063409,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+77063409,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,27
+77136848,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+77490241,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+77527926,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+77931742,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+78036765,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+78346896,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+78473494,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+78730766,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+78920463,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+78925223,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+79139609,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+79256080,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,38
+79256080,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,25
+79256080,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+79272033,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+79450339,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+79680168,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+80085661,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+80161938,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+80421478,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+80851468,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+81258716,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+81387887,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+81424714,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+81793613,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+81890084,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,29
+81890084,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+81890084,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+82748788,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,30
+82748788,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,29
+82748788,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+82812138,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+82997898,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+83000493,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+83148405,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+83248637,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+83597340,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+83701533,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+83976610,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+83986039,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+84327987,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+84327987,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,47
+84327987,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+84345711,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+84585450,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+84585450,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+84585450,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,31
+84588558,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+84588558,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+84588558,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+84760433,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+84773809,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+84896877,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+84942891,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+85019022,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+85136205,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+85225893,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,28
+85225893,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+85225893,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,26
+85460730,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+85565640,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+85687376,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+85733153,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,33
+85733153,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,29
+85733153,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,27
+85774797,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+85915335,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+85946302,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+86279004,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+86545627,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+87177307,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+87192231,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+87393930,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+87653190,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+87653190,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,28
+87653190,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,30
+87681637,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,35
+87681637,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+87681637,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,29
+87719000,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+87916804,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+88281250,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+88376462,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+88910755,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+89143435,Proportional Baseline Exp 1,E1,Proportional Baseline,1,40
+89628573,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+89808192,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+89992553,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+90114375,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+90577487,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+91330762,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+91651634,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+91677015,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+92017990,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+92029142,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+92173211,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+92291462,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+92574677,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+92582068,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+92716320,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+92716320,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+92716320,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+92975880,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+92992435,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+93367603,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+93598180,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+93922021,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+94057218,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,25
+94057218,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,26
+94057218,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,39
+94451609,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+94615401,RL Agent (M2) Game 1 Exp 4,E4,RL Agent (M2),1,27
+94615401,RL Agent (M2) Game 2 Exp 4,E4,RL Agent (M2),2,33
+94615401,RL Agent (M2) Game 3 Exp 4,E4,RL Agent (M2),3,25
+94711775,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+94793973,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+94815040,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+95025156,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+95037991,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+95135734,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+95347373,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+95428526,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+95675568,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+95891360,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+95953636,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+95986750,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,29
+95986750,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,28
+95986750,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,25
+96027415,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+96121907,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+96173527,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,27
+96173527,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+96173527,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,29
+96200694,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,25
+96200694,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,27
+96200694,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,29
+96535892,RL Agent (M1) Exp 1,E1,RL Agent (M1),1,40
+96975134,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,40
+96975134,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,26
+96975134,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,26
+97108971,RL Agent (M1) Exp 2,E2,RL Agent (M1),1,40
+97109185,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+97161148,Interpolating Baseline Exp 2,E2,Interpolating Baseline,1,40
+97424607,Equal Baseline Exp 1,E1,Equal Baseline,1,40
+97588513,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+97742369,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+97792096,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+97859971,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+97916704,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40
+98522310,Mixed Baseline Exp 1,E1,Mixed Baseline,1,40
+99107507,Proportional Baseline Game 1 Exp 4,E4,Proportional Baseline,1,28
+99107507,Proportional Baseline Game 2 Exp 4,E4,Proportional Baseline,2,25
+99107507,Proportional Baseline Game 3 Exp 4,E4,Proportional Baseline,3,35
+99258070,Proportional Baseline Exp 2,E2,Proportional Baseline,1,40
+99303949,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+99399960,Interpolating Baseline Exp 3,E3,Interpolating Baseline,1,40
+99850943,RL Agent (M2) Exp 3,E3,RL Agent (M2),1,40

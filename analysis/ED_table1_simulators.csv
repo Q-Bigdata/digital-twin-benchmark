@@ -1,0 +1,7 @@
+Simulator,Specification,Conditioning information,Parameters
+Marginal null,Unconditional distribution over 21 reciprocation classes,none,22
+Offer-blind Markov,First-order Markov chain over own previous class,none,462
+Structural (MNL),"Multinomial logit on 15 engineered features, squares and 4 interactions","history, offer share, pool",≈700
+Gradient boosting,Histogram gradient-boosted trees on the same 15 features,"history, offer share, pool",≈10^5
+GRU clone,FC(64)–FC(64)–GRU(128)–FC(64)–FC(64)–linear(21); 4 seeds,raw 10-d observation sequence,≈9×10^4 per seed
+Offer-shuffled control,GRU clone trained with offers and pool taken from another game,decoupled,≈9×10^4

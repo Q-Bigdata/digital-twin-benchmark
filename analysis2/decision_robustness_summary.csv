@@ -1,0 +1,31 @@
+menu,criterion,model,human_best,pick_orig,n_variants_correct,n_variants,p_correct_orig,p_correct_min,p_correct_max,margin_orig,status
+E2,sen,GRU clone (paper-rule select),Interp,M1,0,4,0.0015,0.0015,0.358,37.46630859375,"wrong, MC-fragile"
+E2,sen,GRU clone (val-NLL select),Interp,M1,0,4,0.028,0.004,0.405,29.7698974609375,"wrong, MC-fragile"
+E2,sen,Gradient boosting,Interp,M1,3,4,0.392,0.392,0.9905,4.1883544921875,variant-dependent
+E2,sen,Markov (offer-blind),Interp,Interp,4,4,1.0,1.0,1.0,63.59368896484375,"correct, stable"
+E2,sen,Structural MNL,Interp,Interp,4,4,0.8545,0.7895,0.9275,17.11383056640625,"correct, MC-fragile"
+E2,surplus,GRU clone (paper-rule select),M1,M1,4,4,1.0,1.0,1.0,159.2760009765625,"correct, stable"
+E2,surplus,GRU clone (val-NLL select),M1,M1,4,4,1.0,1.0,1.0,154.117919921875,"correct, stable"
+E2,surplus,Gradient boosting,M1,M1,4,4,1.0,1.0,1.0,158.478759765625,"correct, stable"
+E2,surplus,Markov (offer-blind),M1,M1,2,4,0.661,0.371,0.661,5.87701416015625,variant-dependent
+E2,surplus,Structural MNL,M1,M1,4,4,1.0,1.0,1.0,125.0618896484375,"correct, stable"
+E3,sen,GRU clone (paper-rule select),Interp,Interp,4,4,0.981,0.867,0.997,31.36126708984375,"correct, MC-fragile"
+E3,sen,GRU clone (val-NLL select),Interp,Interp,3,4,0.7,0.3905,0.946,8.37127685546875,variant-dependent
+E3,sen,Gradient boosting,Interp,Interp,4,4,0.5085,0.5085,0.7595,0.3173828125,"correct, MC-fragile"
+E3,sen,Markov (offer-blind),Interp,Interp,4,4,1.0,1.0,1.0,128.85498046875,"correct, stable"
+E3,sen,Structural MNL,Interp,Interp,4,4,1.0,1.0,1.0,155.0916748046875,"correct, stable"
+E3,surplus,GRU clone (paper-rule select),M2,M2,4,4,1.0,1.0,1.0,122.076416015625,"correct, stable"
+E3,surplus,GRU clone (val-NLL select),M2,M2,4,4,1.0,1.0,1.0,150.3131103515625,"correct, stable"
+E3,surplus,Gradient boosting,M2,M2,4,4,1.0,1.0,1.0,189.0167236328125,"correct, stable"
+E3,surplus,Markov (offer-blind),M2,Interp,0,4,0.042,0.0205,0.128,27.22637939453125,"wrong, MC-fragile"
+E3,surplus,Structural MNL,M2,Interp,1,4,0.2725,0.2725,0.583,12.3065185546875,variant-dependent
+E4g1,sen,GRU clone (paper-rule select),M2,M2,4,4,1.0,1.0,1.0,135.95574951171875,"correct, stable"
+E4g1,sen,GRU clone (val-NLL select),M2,M2,4,4,1.0,1.0,1.0,152.70095825195312,"correct, stable"
+E4g1,sen,Gradient boosting,M2,M2,4,4,1.0,1.0,1.0,188.27203369140625,"correct, stable"
+E4g1,sen,Markov (offer-blind),M2,M2,4,4,1.0,1.0,1.0,50.177520751953125,"correct, stable"
+E4g1,sen,Structural MNL,M2,M2,4,4,1.0,1.0,1.0,118.17904663085938,"correct, stable"
+E4g1,surplus,GRU clone (paper-rule select),M2,M2,4,4,1.0,1.0,1.0,145.45867919921875,"correct, stable"
+E4g1,surplus,GRU clone (val-NLL select),M2,M2,4,4,1.0,1.0,1.0,158.59149169921875,"correct, stable"
+E4g1,surplus,Gradient boosting,M2,M2,4,4,1.0,1.0,1.0,202.44500732421875,"correct, stable"
+E4g1,surplus,Markov (offer-blind),M2,M2,4,4,1.0,1.0,1.0,59.20562744140625,"correct, stable"
+E4g1,surplus,Structural MNL,M2,M2,4,4,1.0,1.0,1.0,103.027099609375,"correct, stable"

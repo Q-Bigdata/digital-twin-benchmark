@@ -1,0 +1,699 @@
+{
+ "rerun_vs_first": {
+  "n": 65,
+  "median_abs": 11.236336097121239,
+  "max_abs": 37.817378617823124,
+  "max_abs_pct": 3.3457503618398645,
+  "median_se_2048": 10.28480210651739,
+  "implied_se_512": 20.56960421303478
+ },
+ "surr_stage": [
+  {
+   "variant": "M1pre",
+   "test_mae_min": 2.036931037902832,
+   "test_mae_max": 2.2741341590881348,
+   "incl_dis_max": 0.02586206896551724,
+   "ret_mae_max": 1.0521247531869449e-05,
+   "test_set": "human E2 M1"
+  },
+  {
+   "variant": "M2preE3",
+   "test_mae_min": 1.5595295429229736,
+   "test_mae_max": 1.9618932008743286,
+   "incl_dis_max": 0.015823903818953326,
+   "ret_mae_max": 0.25086018443107605,
+   "test_set": "human E3 M2"
+  },
+  {
+   "variant": "M2preE4",
+   "test_mae_min": 1.5081076622009277,
+   "test_mae_max": 1.9752117395401,
+   "incl_dis_max": 0.011935483870967743,
+   "ret_mae_max": 0.19579735398292542,
+   "test_set": "human E4 M2"
+  }
+ ],
+ "surr_orig": [
+  {
+   "surrogate": "M1",
+   "target": "E1 human",
+   "status": "in-sample",
+   "mae": 2.1635777950286865,
+   "incl_disagree_rate": 0.0184670373312152,
+   "ret_pred_mean": 9.574617934049456e-07,
+   "ret_obs_mean": 1.6134441693793633e-07
+  },
+  {
+   "surrogate": "M1-full",
+   "target": "E1 human",
+   "status": "in-sample",
+   "mae": 2.1635777950286865,
+   "incl_disagree_rate": 0.0184670373312152,
+   "ret_pred_mean": -4.923656149458111e-09,
+   "ret_obs_mean": 1.6134441693793633e-07
+  },
+  {
+   "surrogate": "M1",
+   "target": "E2 human",
+   "status": "in-sample (epoch-selection set)",
+   "mae": 2.01193904876709,
+   "incl_disagree_rate": 0.0204272863568215,
+   "ret_pred_mean": 1.2945914704687311e-06,
+   "ret_obs_mean": -1.3913708585278073e-07
+  },
+  {
+   "surrogate": "M1-full",
+   "target": "E2 human",
+   "status": "in-sample (epoch-selection set)",
+   "mae": 2.0119388103485107,
+   "incl_disagree_rate": 0.0204272863568215,
+   "ret_pred_mean": 3.515512219109951e-07,
+   "ret_obs_mean": -1.3913708585278073e-07
+  },
+  {
+   "surrogate": "M1",
+   "target": "published clone rollouts",
+   "status": "in-sample",
+   "mae": 1.1407243013381958,
+   "incl_disagree_rate": 0.0119455338894105,
+   "ret_pred_mean": 1.4781873005631496e-06,
+   "ret_obs_mean": -3.199810976184381e-07
+  },
+  {
+   "surrogate": "M2",
+   "target": "E3 human",
+   "status": "in-sample",
+   "mae": 1.4061846733093262,
+   "incl_disagree_rate": 0.0119342291371994,
+   "ret_pred_mean": 1.57350754737854,
+   "ret_obs_mean": 1.4902875423431396
+  },
+  {
+   "surrogate": "M2",
+   "target": "E4 human",
+   "status": "in-sample (epoch-selection set)",
+   "mae": 1.340474247932434,
+   "incl_disagree_rate": 0.0091129032258064,
+   "ret_pred_mean": 1.139354228973389,
+   "ret_obs_mean": 1.0765738487243652
+  },
+  {
+   "surrogate": "M2",
+   "target": "published clone rollouts",
+   "status": "in-sample",
+   "mae": 1.4562054872512815,
+   "incl_disagree_rate": 0.0117424645862179,
+   "ret_pred_mean": 1.4711768627166748,
+   "ret_obs_mean": 1.3775017261505127
+  }
+ ],
+ "M1_retention": {
+  "max_abs_retention": 3.05811361793994e-08,
+  "max_full_vs_orig": 17.360839001834393
+ },
+ "stage_dev": {
+  "median_pct": 0.830550520352715,
+  "max_pct": 1.9114300768155439
+ },
+ "decoder": {
+  "n": 52,
+  "median_pct": 0.8741319249698991,
+  "max_abs_pct": 3.4397451369624132,
+  "decisions_compared": 24,
+  "decisions_changed": 2,
+  "changed": [
+   {
+    "menu": "E3",
+    "crit": "surplus",
+    "model": "Structural MNL",
+    "uniform": "E3:Interp",
+    "midpoint": "E3:M2",
+    "same": false
+   },
+   {
+    "menu": "E3",
+    "crit": "sen",
+    "model": "Gradient boosting",
+    "uniform": "E3:Interp",
+    "midpoint": "E3:M2",
+    "same": false
+   }
+  ]
+ },
+ "masked": {
+  "tau_all": 0.828302688169126,
+  "tau_first": 0.9047619047619049,
+  "tau_E2E3": 0.7999999999999999,
+  "mean_bias_E2E3": -6.780530326019672,
+  "mabs_E2E3": 6.780530326019672,
+  "nll_weighted": 2.39909556904755,
+  "gru_tau_all": 0.828302688169126,
+  "decisions": [
+   {
+    "menu": "E2",
+    "crit": "surplus",
+    "pick": "E2:M1",
+    "human": "E2:M1"
+   },
+   {
+    "menu": "E2",
+    "crit": "sen",
+    "pick": "E2:M1",
+    "human": "E2:Interp"
+   },
+   {
+    "menu": "E3",
+    "crit": "surplus",
+    "pick": "E3:M2",
+    "human": "E3:M2"
+   },
+   {
+    "menu": "E3",
+    "crit": "sen",
+    "pick": "E3:M2",
+    "human": "E3:Interp"
+   },
+   {
+    "menu": "E4g1",
+    "crit": "surplus",
+    "pick": "E4:M2:g1",
+    "human": "E4:M2:g1"
+   },
+   {
+    "menu": "E4g1",
+    "crit": "sen",
+    "pick": "E4:M2:g1",
+    "human": "E4:M2:g1"
+   }
+  ],
+  "within_menu_pairs_correct": "5/5 first-game menus; 7/7 all",
+  "nll_matched": {
+   "masked": 2.39909556904755,
+   "gru": 2.215790855926552,
+   "markov": 2.265366884217691
+  }
+ },
+ "calib_overall_T1": [
+  {
+   "model": "GRU clone (paper-rule select)",
+   "n": 12118.0,
+   "obs_c": 34.3173,
+   "pred_unif": 34.1982,
+   "pred_mid": 34.2044,
+   "obs_zero": 0.0581,
+   "pred_zero": 0.0651,
+   "infeasible": 0.1023
+  },
+  {
+   "model": "GRU clone (val-NLL select)",
+   "n": 12118.0,
+   "obs_c": 34.3173,
+   "pred_unif": 34.1997,
+   "pred_mid": 34.2054,
+   "obs_zero": 0.0581,
+   "pred_zero": 0.0638,
+   "infeasible": 0.1047
+  },
+  {
+   "model": "Gradient boosting",
+   "n": 12118.0,
+   "obs_c": 34.3173,
+   "pred_unif": 34.0076,
+   "pred_mid": 34.0151,
+   "obs_zero": 0.0581,
+   "pred_zero": 0.0671,
+   "infeasible": 0.0579
+  },
+  {
+   "model": "Markov (offer-blind)",
+   "n": 12118.0,
+   "obs_c": 34.3173,
+   "pred_unif": 32.7021,
+   "pred_mid": 32.7069,
+   "obs_zero": 0.0581,
+   "pred_zero": 0.0699,
+   "infeasible": 0.1147
+  },
+  {
+   "model": "Structural MNL",
+   "n": 12118.0,
+   "obs_c": 34.3173,
+   "pred_unif": 33.8961,
+   "pred_mid": 33.8992,
+   "obs_zero": 0.0581,
+   "pred_zero": 0.0607,
+   "infeasible": 0.1037
+  }
+ ],
+ "calib_overall_T2": [
+  {
+   "model": "GRU clone (paper-rule select)",
+   "n": 16213.0,
+   "obs_c": 31.9165,
+   "pred_unif": 32.0428,
+   "pred_mid": 32.0503,
+   "obs_zero": 0.0681,
+   "pred_zero": 0.0677,
+   "infeasible": 0.0942
+  },
+  {
+   "model": "GRU clone (val-NLL select)",
+   "n": 16213.0,
+   "obs_c": 31.9165,
+   "pred_unif": 31.797,
+   "pred_mid": 31.8032,
+   "obs_zero": 0.0681,
+   "pred_zero": 0.0691,
+   "infeasible": 0.0901
+  },
+  {
+   "model": "Gradient boosting",
+   "n": 16213.0,
+   "obs_c": 31.9165,
+   "pred_unif": 32.0406,
+   "pred_mid": 32.0463,
+   "obs_zero": 0.0681,
+   "pred_zero": 0.0718,
+   "infeasible": 0.0427
+  },
+  {
+   "model": "Markov (offer-blind)",
+   "n": 16213.0,
+   "obs_c": 31.9165,
+   "pred_unif": 31.1691,
+   "pred_mid": 31.1761,
+   "obs_zero": 0.0681,
+   "pred_zero": 0.0736,
+   "infeasible": 0.1059
+  },
+  {
+   "model": "Structural MNL",
+   "n": 16213.0,
+   "obs_c": 31.9165,
+   "pred_unif": 31.6191,
+   "pred_mid": 31.622,
+   "obs_zero": 0.0681,
+   "pred_zero": 0.0704,
+   "infeasible": 0.0943
+  }
+ ],
+ "calib_strata": {
+  "n_strata": 235,
+  "max_abs_err_pct": 26.373827817585134,
+  "median_abs_err_pct": 1.7998696012266255,
+  "worst": [
+   {
+    "regime": "T2",
+    "model": "Markov (offer-blind)",
+    "cell": "E3:Interp",
+    "stratum": "prev_excluded",
+    "level": "1.0",
+    "n": 222,
+    "obs_c": 7.82,
+    "pred_unif": 5.76,
+    "err_unif_pct": -26.37
+   },
+   {
+    "regime": "T2",
+    "model": "GRU clone (paper-rule select)",
+    "cell": "E3:Interp",
+    "stratum": "prev_excluded",
+    "level": "1.0",
+    "n": 222,
+    "obs_c": 7.82,
+    "pred_unif": 9.85,
+    "err_unif_pct": 25.87
+   },
+   {
+    "regime": "T2",
+    "model": "GRU clone (val-NLL select)",
+    "cell": "E3:Interp",
+    "stratum": "prev_excluded",
+    "level": "1.0",
+    "n": 222,
+    "obs_c": 7.82,
+    "pred_unif": 9.61,
+    "err_unif_pct": 22.82
+   },
+   {
+    "regime": "T2",
+    "model": "GRU clone (paper-rule select)",
+    "cell": "E3:M2",
+    "stratum": "prev_excluded",
+    "level": "1.0",
+    "n": 539,
+    "obs_c": 3.82,
+    "pred_unif": 4.41,
+    "err_unif_pct": 15.51
+   },
+   {
+    "regime": "T2",
+    "model": "GRU clone (val-NLL select)",
+    "cell": "E3:M2",
+    "stratum": "prev_excluded",
+    "level": "1.0",
+    "n": 539,
+    "obs_c": 3.82,
+    "pred_unif": 4.37,
+    "err_unif_pct": 14.47
+   }
+  ]
+ },
+ "calib_reentry": [
+  {
+   "regime": "T1",
+   "model": "GRU clone (paper-rule select)",
+   "level": "0.0",
+   "obs_c": 35.672,
+   "pred_unif": 35.454,
+   "obs_zero": 0.05,
+   "pred_zero": 0.059
+  },
+  {
+   "regime": "T1",
+   "model": "GRU clone (paper-rule select)",
+   "level": "1.0",
+   "obs_c": 6.071,
+   "pred_unif": 8.342,
+   "obs_zero": 0.374,
+   "pred_zero": 0.3
+  },
+  {
+   "regime": "T1",
+   "model": "GRU clone (val-NLL select)",
+   "level": "0.0",
+   "obs_c": 35.672,
+   "pred_unif": 35.45,
+   "obs_zero": 0.05,
+   "pred_zero": 0.058
+  },
+  {
+   "regime": "T1",
+   "model": "GRU clone (val-NLL select)",
+   "level": "1.0",
+   "obs_c": 6.071,
+   "pred_unif": 8.356,
+   "obs_zero": 0.374,
+   "pred_zero": 0.288
+  },
+  {
+   "regime": "T1",
+   "model": "Gradient boosting",
+   "level": "0.0",
+   "obs_c": 35.672,
+   "pred_unif": 35.304,
+   "obs_zero": 0.05,
+   "pred_zero": 0.059
+  },
+  {
+   "regime": "T1",
+   "model": "Gradient boosting",
+   "level": "1.0",
+   "obs_c": 6.071,
+   "pred_unif": 6.498,
+   "obs_zero": 0.374,
+   "pred_zero": 0.389
+  },
+  {
+   "regime": "T1",
+   "model": "Markov (offer-blind)",
+   "level": "0.0",
+   "obs_c": 35.672,
+   "pred_unif": 33.925,
+   "obs_zero": 0.05,
+   "pred_zero": 0.061
+  },
+  {
+   "regime": "T1",
+   "model": "Markov (offer-blind)",
+   "level": "1.0",
+   "obs_c": 6.071,
+   "pred_unif": 4.811,
+   "obs_zero": 0.374,
+   "pred_zero": 0.456
+  },
+  {
+   "regime": "T1",
+   "model": "Structural MNL",
+   "level": "0.0",
+   "obs_c": 35.672,
+   "pred_unif": 35.232,
+   "obs_zero": 0.05,
+   "pred_zero": 0.054
+  },
+  {
+   "regime": "T1",
+   "model": "Structural MNL",
+   "level": "1.0",
+   "obs_c": 6.071,
+   "pred_unif": 6.743,
+   "obs_zero": 0.374,
+   "pred_zero": 0.314
+  },
+  {
+   "regime": "T2",
+   "model": "GRU clone (paper-rule select)",
+   "level": "0.0",
+   "obs_c": 33.332,
+   "pred_unif": 33.415,
+   "obs_zero": 0.055,
+   "pred_zero": 0.057
+  },
+  {
+   "regime": "T2",
+   "model": "GRU clone (paper-rule select)",
+   "level": "1.0",
+   "obs_c": 5.821,
+   "pred_unif": 7.129,
+   "obs_zero": 0.366,
+   "pred_zero": 0.283
+  },
+  {
+   "regime": "T2",
+   "model": "GRU clone (val-NLL select)",
+   "level": "0.0",
+   "obs_c": 33.332,
+   "pred_unif": 33.161,
+   "obs_zero": 0.055,
+   "pred_zero": 0.059
+  },
+  {
+   "regime": "T2",
+   "model": "GRU clone (val-NLL select)",
+   "level": "1.0",
+   "obs_c": 5.821,
+   "pred_unif": 6.99,
+   "obs_zero": 0.366,
+   "pred_zero": 0.283
+  },
+  {
+   "regime": "T2",
+   "model": "Gradient boosting",
+   "level": "0.0",
+   "obs_c": 33.332,
+   "pred_unif": 33.471,
+   "obs_zero": 0.055,
+   "pred_zero": 0.057
+  },
+  {
+   "regime": "T2",
+   "model": "Gradient boosting",
+   "level": "1.0",
+   "obs_c": 5.821,
+   "pred_unif": 5.508,
+   "obs_zero": 0.366,
+   "pred_zero": 0.374
+  },
+  {
+   "regime": "T2",
+   "model": "Markov (offer-blind)",
+   "level": "0.0",
+   "obs_c": 33.332,
+   "pred_unif": 32.555,
+   "obs_zero": 0.055,
+   "pred_zero": 0.061
+  },
+  {
+   "regime": "T2",
+   "model": "Markov (offer-blind)",
+   "level": "1.0",
+   "obs_c": 5.821,
+   "pred_unif": 4.984,
+   "obs_zero": 0.366,
+   "pred_zero": 0.403
+  },
+  {
+   "regime": "T2",
+   "model": "Structural MNL",
+   "level": "0.0",
+   "obs_c": 33.332,
+   "pred_unif": 33.009,
+   "obs_zero": 0.055,
+   "pred_zero": 0.057
+  },
+  {
+   "regime": "T2",
+   "model": "Structural MNL",
+   "level": "1.0",
+   "obs_c": 5.821,
+   "pred_unif": 5.908,
+   "obs_zero": 0.366,
+   "pred_zero": 0.341
+  }
+ ],
+ "design": {
+  "GRU clone (paper-rule select)": {
+   "k_best_surplus": 12,
+   "k_plateau": [
+    8,
+    12,
+    16,
+    22,
+    30,
+    45
+   ],
+   "k_best_sen": 12,
+   "w0_at_22": 0.6463598012924194,
+   "range_pred_mean_k8_100": [
+    1128.1591796875,
+    1172.729248046875
+   ]
+  },
+  "GRU clone (val-NLL select)": {
+   "k_best_surplus": 16,
+   "k_plateau": [
+    8,
+    12,
+    16,
+    22,
+    30,
+    45,
+    70,
+    100
+   ],
+   "k_best_sen": 12,
+   "w0_at_22": 0.6606531143188477,
+   "range_pred_mean_k8_100": [
+    1154.822509765625,
+    1179.246826171875
+   ]
+  },
+  "Gradient boosting": {
+   "k_best_surplus": 12,
+   "k_plateau": [
+    8,
+    12,
+    16,
+    22,
+    30,
+    45,
+    70,
+    100
+   ],
+   "k_best_sen": 8,
+   "w0_at_22": 0.7167642712593079,
+   "range_pred_mean_k8_100": [
+    1173.166259765625,
+    1189.249755859375
+   ]
+  },
+  "Markov (offer-blind)": {
+   "k_best_surplus": 8,
+   "k_plateau": [
+    4,
+    8,
+    12,
+    16
+   ],
+   "k_best_sen": 4,
+   "w0_at_22": 0.8496468663215637,
+   "range_pred_mean_k8_100": [
+    841.0245361328125,
+    896.144775390625
+   ]
+  },
+  "Structural MNL": {
+   "k_best_surplus": 12,
+   "k_plateau": [
+    8,
+    12,
+    16,
+    22,
+    30,
+    45,
+    70,
+    100
+   ],
+   "k_best_sen": 12,
+   "w0_at_22": 0.7897005677223206,
+   "range_pred_mean_k8_100": [
+    1149.69287109375,
+    1176.87255859375
+   ]
+  }
+ },
+ "traj_pool_mae": {
+  "GRU clone (paper-rule select)": 10.716153917801106,
+  "GRU clone (val-NLL select)": 10.93018367836263,
+  "Gradient boosting": 12.452367305227861,
+  "Markov (offer-blind)": 53.03609603946289,
+  "Structural MNL": 13.198987420415035
+ },
+ "traj_active_mae": {
+  "GRU clone (paper-rule select)": 0.37203043619791665,
+  "GRU clone (val-NLL select)": 0.38596435546875,
+  "Gradient boosting": 0.3612548828125,
+  "Markov (offer-blind)": 0.6326855468750002,
+  "Structural MNL": 0.2849609375
+ },
+ "decision_status": [
+  {
+   "menu": "E2",
+   "criterion": "sen",
+   "correct, MC-fragile": 1,
+   "correct, stable": 1,
+   "variant-dependent": 1,
+   "wrong, MC-fragile": 2
+  },
+  {
+   "menu": "E2",
+   "criterion": "surplus",
+   "correct, MC-fragile": 0,
+   "correct, stable": 4,
+   "variant-dependent": 1,
+   "wrong, MC-fragile": 0
+  },
+  {
+   "menu": "E3",
+   "criterion": "sen",
+   "correct, MC-fragile": 2,
+   "correct, stable": 2,
+   "variant-dependent": 1,
+   "wrong, MC-fragile": 0
+  },
+  {
+   "menu": "E3",
+   "criterion": "surplus",
+   "correct, MC-fragile": 0,
+   "correct, stable": 3,
+   "variant-dependent": 1,
+   "wrong, MC-fragile": 1
+  },
+  {
+   "menu": "E4g1",
+   "criterion": "sen",
+   "correct, MC-fragile": 0,
+   "correct, stable": 5,
+   "variant-dependent": 0,
+   "wrong, MC-fragile": 0
+  },
+  {
+   "menu": "E4g1",
+   "criterion": "surplus",
+   "correct, MC-fragile": 0,
+   "correct, stable": 5,
+   "variant-dependent": 0,
+   "wrong, MC-fragile": 0
+  }
+ ]
+}

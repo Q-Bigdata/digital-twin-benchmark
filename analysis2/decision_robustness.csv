@@ -1,0 +1,121 @@
+menu,criterion,regime,model,variant,pick,human_best,correct,margin,freq_pick_correct
+E2,surplus,T1,Structural MNL,orig,E2:M1,E2:M1,True,125.0618896484375,1.0
+E2,sen,T1,Structural MNL,orig,E2:Interp,E2:Interp,True,17.11383056640625,0.8545
+E2,surplus,T1,Structural MNL,stage0,E2:M1,E2:M1,True,132.2384033203125,1.0
+E2,sen,T1,Structural MNL,stage0,E2:Interp,E2:Interp,True,19.87066650390625,0.907
+E2,surplus,T1,Structural MNL,stage1,E2:M1,E2:M1,True,145.31201171875,1.0
+E2,sen,T1,Structural MNL,stage1,E2:Interp,E2:Interp,True,21.398681640625,0.9275
+E2,surplus,T1,Structural MNL,stage2,E2:M1,E2:M1,True,132.2440185546875,1.0
+E2,sen,T1,Structural MNL,stage2,E2:Interp,E2:Interp,True,13.06866455078125,0.7895
+E2,surplus,T1,Gradient boosting,orig,E2:M1,E2:M1,True,158.478759765625,1.0
+E2,sen,T1,Gradient boosting,orig,E2:M1,E2:Interp,False,4.1883544921875,0.392
+E2,surplus,T1,Gradient boosting,stage0,E2:M1,E2:M1,True,145.020751953125,1.0
+E2,sen,T1,Gradient boosting,stage0,E2:Interp,E2:Interp,True,14.4197998046875,0.8315
+E2,surplus,T1,Gradient boosting,stage1,E2:M1,E2:M1,True,132.998291015625,1.0
+E2,sen,T1,Gradient boosting,stage1,E2:Interp,E2:Interp,True,36.88525390625,0.9905
+E2,surplus,T1,Gradient boosting,stage2,E2:M1,E2:M1,True,142.9228515625,1.0
+E2,sen,T1,Gradient boosting,stage2,E2:Interp,E2:Interp,True,4.8565673828125,0.6185
+E2,surplus,T1,GRU clone (val-NLL select),orig,E2:M1,E2:M1,True,154.117919921875,1.0
+E2,sen,T1,GRU clone (val-NLL select),orig,E2:M1,E2:Interp,False,29.7698974609375,0.028
+E2,surplus,T1,GRU clone (val-NLL select),stage0,E2:M1,E2:M1,True,157.3609619140625,1.0
+E2,sen,T1,GRU clone (val-NLL select),stage0,E2:M1,E2:Interp,False,26.299072265625,0.0385
+E2,surplus,T1,GRU clone (val-NLL select),stage1,E2:M1,E2:M1,True,148.8922119140625,1.0
+E2,sen,T1,GRU clone (val-NLL select),stage1,E2:M1,E2:Interp,False,3.40277099609375,0.405
+E2,surplus,T1,GRU clone (val-NLL select),stage2,E2:M1,E2:M1,True,160.6240234375,1.0
+E2,sen,T1,GRU clone (val-NLL select),stage2,E2:M1,E2:Interp,False,39.4300537109375,0.004
+E2,surplus,T1,GRU clone (paper-rule select),orig,E2:M1,E2:M1,True,159.2760009765625,1.0
+E2,sen,T1,GRU clone (paper-rule select),orig,E2:M1,E2:Interp,False,37.46630859375,0.0015
+E2,surplus,T1,GRU clone (paper-rule select),stage0,E2:M1,E2:M1,True,139.84765625,1.0
+E2,sen,T1,GRU clone (paper-rule select),stage0,E2:M1,E2:Interp,False,12.46533203125,0.1725
+E2,surplus,T1,GRU clone (paper-rule select),stage1,E2:M1,E2:M1,True,142.8719482421875,1.0
+E2,sen,T1,GRU clone (paper-rule select),stage1,E2:M1,E2:Interp,False,5.4229736328125,0.358
+E2,surplus,T1,GRU clone (paper-rule select),stage2,E2:M1,E2:M1,True,158.650390625,1.0
+E2,sen,T1,GRU clone (paper-rule select),stage2,E2:M1,E2:Interp,False,37.9022216796875,0.002
+E2,surplus,T1,Markov (offer-blind),orig,E2:M1,E2:M1,True,5.87701416015625,0.661
+E2,sen,T1,Markov (offer-blind),orig,E2:Interp,E2:Interp,True,63.59368896484375,1.0
+E2,surplus,T1,Markov (offer-blind),stage0,E2:Interp,E2:M1,False,5.09552001953125,0.371
+E2,sen,T1,Markov (offer-blind),stage0,E2:Interp,E2:Interp,True,75.0062255859375,1.0
+E2,surplus,T1,Markov (offer-blind),stage1,E2:M1,E2:M1,True,2.37237548828125,0.5775
+E2,sen,T1,Markov (offer-blind),stage1,E2:Interp,E2:Interp,True,73.39581298828125,1.0
+E2,surplus,T1,Markov (offer-blind),stage2,E2:Interp,E2:M1,False,0.04010009765625,0.5045
+E2,sen,T1,Markov (offer-blind),stage2,E2:Interp,E2:Interp,True,64.2401123046875,1.0
+E3,surplus,T2,Structural MNL,orig,E3:Interp,E3:M2,False,12.3065185546875,0.2725
+E3,sen,T2,Structural MNL,orig,E3:Interp,E3:Interp,True,155.0916748046875,1.0
+E3,surplus,T2,Structural MNL,stage0,E3:M2,E3:M2,True,3.94482421875,0.583
+E3,sen,T2,Structural MNL,stage0,E3:Interp,E3:Interp,True,131.4805908203125,1.0
+E3,surplus,T2,Structural MNL,stage1,E3:Interp,E3:M2,False,7.082763671875,0.3535
+E3,sen,T2,Structural MNL,stage1,E3:Interp,E3:Interp,True,152.19183349609375,1.0
+E3,surplus,T2,Structural MNL,stage2,E3:Interp,E3:M2,False,11.61865234375,0.2745
+E3,sen,T2,Structural MNL,stage2,E3:Interp,E3:Interp,True,154.74481201171875,1.0
+E3,surplus,T2,Gradient boosting,orig,E3:M2,E3:M2,True,189.0167236328125,1.0
+E3,sen,T2,Gradient boosting,orig,E3:Interp,E3:Interp,True,0.3173828125,0.5085
+E3,surplus,T2,Gradient boosting,stage0,E3:M2,E3:M2,True,171.7413330078125,1.0
+E3,sen,T2,Gradient boosting,stage0,E3:Interp,E3:Interp,True,0.22412109375,0.525
+E3,surplus,T2,Gradient boosting,stage1,E3:M2,E3:M2,True,174.49169921875,1.0
+E3,sen,T2,Gradient boosting,stage1,E3:Interp,E3:Interp,True,11.732177734375,0.7595
+E3,surplus,T2,Gradient boosting,stage2,E3:M2,E3:M2,True,177.0587158203125,1.0
+E3,sen,T2,Gradient boosting,stage2,E3:Interp,E3:Interp,True,6.6866455078125,0.657
+E3,surplus,T2,GRU clone (val-NLL select),orig,E3:M2,E3:M2,True,150.3131103515625,1.0
+E3,sen,T2,GRU clone (val-NLL select),orig,E3:Interp,E3:Interp,True,8.37127685546875,0.7
+E3,surplus,T2,GRU clone (val-NLL select),stage0,E3:M2,E3:M2,True,149.383056640625,1.0
+E3,sen,T2,GRU clone (val-NLL select),stage0,E3:M2,E3:Interp,False,5.34368896484375,0.3905
+E3,surplus,T2,GRU clone (val-NLL select),stage1,E3:M2,E3:M2,True,131.874267578125,1.0
+E3,sen,T2,GRU clone (val-NLL select),stage1,E3:Interp,E3:Interp,True,24.2335205078125,0.946
+E3,surplus,T2,GRU clone (val-NLL select),stage2,E3:M2,E3:M2,True,133.5006103515625,1.0
+E3,sen,T2,GRU clone (val-NLL select),stage2,E3:Interp,E3:Interp,True,18.3511962890625,0.883
+E3,surplus,T2,GRU clone (paper-rule select),orig,E3:M2,E3:M2,True,122.076416015625,1.0
+E3,sen,T2,GRU clone (paper-rule select),orig,E3:Interp,E3:Interp,True,31.36126708984375,0.981
+E3,surplus,T2,GRU clone (paper-rule select),stage0,E3:M2,E3:M2,True,123.93017578125,1.0
+E3,sen,T2,GRU clone (paper-rule select),stage0,E3:Interp,E3:Interp,True,17.402099609375,0.867
+E3,surplus,T2,GRU clone (paper-rule select),stage1,E3:M2,E3:M2,True,123.0037841796875,1.0
+E3,sen,T2,GRU clone (paper-rule select),stage1,E3:Interp,E3:Interp,True,27.97821044921875,0.979
+E3,surplus,T2,GRU clone (paper-rule select),stage2,E3:M2,E3:M2,True,109.8551025390625,1.0
+E3,sen,T2,GRU clone (paper-rule select),stage2,E3:Interp,E3:Interp,True,39.81494140625,0.997
+E3,surplus,T2,Markov (offer-blind),orig,E3:Interp,E3:M2,False,27.22637939453125,0.042
+E3,sen,T2,Markov (offer-blind),orig,E3:Interp,E3:Interp,True,128.85498046875,1.0
+E3,surplus,T2,Markov (offer-blind),stage0,E3:Interp,E3:M2,False,17.4993896484375,0.128
+E3,sen,T2,Markov (offer-blind),stage0,E3:Interp,E3:Interp,True,112.9144287109375,1.0
+E3,surplus,T2,Markov (offer-blind),stage1,E3:Interp,E3:M2,False,30.86126708984375,0.0205
+E3,sen,T2,Markov (offer-blind),stage1,E3:Interp,E3:Interp,True,136.2120361328125,1.0
+E3,surplus,T2,Markov (offer-blind),stage2,E3:Interp,E3:M2,False,31.123046875,0.0255
+E3,sen,T2,Markov (offer-blind),stage2,E3:Interp,E3:Interp,True,133.6015625,1.0
+E4g1,surplus,T3,Structural MNL,orig,E4:M2:g1,E4:M2:g1,True,103.027099609375,1.0
+E4g1,sen,T3,Structural MNL,orig,E4:M2:g1,E4:M2:g1,True,118.17904663085938,1.0
+E4g1,surplus,T3,Structural MNL,stage0,E4:M2:g1,E4:M2:g1,True,99.05908203125,1.0
+E4g1,sen,T3,Structural MNL,stage0,E4:M2:g1,E4:M2:g1,True,119.41604614257812,1.0
+E4g1,surplus,T3,Structural MNL,stage1,E4:M2:g1,E4:M2:g1,True,103.97821044921875,1.0
+E4g1,sen,T3,Structural MNL,stage1,E4:M2:g1,E4:M2:g1,True,124.35586547851562,1.0
+E4g1,surplus,T3,Structural MNL,stage2,E4:M2:g1,E4:M2:g1,True,102.3135986328125,1.0
+E4g1,sen,T3,Structural MNL,stage2,E4:M2:g1,E4:M2:g1,True,122.46658325195312,1.0
+E4g1,surplus,T3,Gradient boosting,orig,E4:M2:g1,E4:M2:g1,True,202.44500732421875,1.0
+E4g1,sen,T3,Gradient boosting,orig,E4:M2:g1,E4:M2:g1,True,188.27203369140625,1.0
+E4g1,surplus,T3,Gradient boosting,stage0,E4:M2:g1,E4:M2:g1,True,197.218994140625,1.0
+E4g1,sen,T3,Gradient boosting,stage0,E4:M2:g1,E4:M2:g1,True,189.86322021484375,1.0
+E4g1,surplus,T3,Gradient boosting,stage1,E4:M2:g1,E4:M2:g1,True,198.0216064453125,1.0
+E4g1,sen,T3,Gradient boosting,stage1,E4:M2:g1,E4:M2:g1,True,194.88385009765625,1.0
+E4g1,surplus,T3,Gradient boosting,stage2,E4:M2:g1,E4:M2:g1,True,193.3643798828125,1.0
+E4g1,sen,T3,Gradient boosting,stage2,E4:M2:g1,E4:M2:g1,True,182.9083251953125,1.0
+E4g1,surplus,T3,GRU clone (val-NLL select),orig,E4:M2:g1,E4:M2:g1,True,158.59149169921875,1.0
+E4g1,sen,T3,GRU clone (val-NLL select),orig,E4:M2:g1,E4:M2:g1,True,152.70095825195312,1.0
+E4g1,surplus,T3,GRU clone (val-NLL select),stage0,E4:M2:g1,E4:M2:g1,True,157.754150390625,1.0
+E4g1,sen,T3,GRU clone (val-NLL select),stage0,E4:M2:g1,E4:M2:g1,True,153.98080444335938,1.0
+E4g1,surplus,T3,GRU clone (val-NLL select),stage1,E4:M2:g1,E4:M2:g1,True,154.9859619140625,1.0
+E4g1,sen,T3,GRU clone (val-NLL select),stage1,E4:M2:g1,E4:M2:g1,True,156.09689331054688,1.0
+E4g1,surplus,T3,GRU clone (val-NLL select),stage2,E4:M2:g1,E4:M2:g1,True,152.8433837890625,1.0
+E4g1,sen,T3,GRU clone (val-NLL select),stage2,E4:M2:g1,E4:M2:g1,True,147.61209106445312,1.0
+E4g1,surplus,T3,GRU clone (paper-rule select),orig,E4:M2:g1,E4:M2:g1,True,145.45867919921875,1.0
+E4g1,sen,T3,GRU clone (paper-rule select),orig,E4:M2:g1,E4:M2:g1,True,135.95574951171875,1.0
+E4g1,surplus,T3,GRU clone (paper-rule select),stage0,E4:M2:g1,E4:M2:g1,True,140.946533203125,1.0
+E4g1,sen,T3,GRU clone (paper-rule select),stage0,E4:M2:g1,E4:M2:g1,True,135.8787841796875,1.0
+E4g1,surplus,T3,GRU clone (paper-rule select),stage1,E4:M2:g1,E4:M2:g1,True,141.04791259765625,1.0
+E4g1,sen,T3,GRU clone (paper-rule select),stage1,E4:M2:g1,E4:M2:g1,True,139.08575439453125,1.0
+E4g1,surplus,T3,GRU clone (paper-rule select),stage2,E4:M2:g1,E4:M2:g1,True,139.31256103515625,1.0
+E4g1,sen,T3,GRU clone (paper-rule select),stage2,E4:M2:g1,E4:M2:g1,True,129.76434326171875,1.0
+E4g1,surplus,T3,Markov (offer-blind),orig,E4:M2:g1,E4:M2:g1,True,59.20562744140625,1.0
+E4g1,sen,T3,Markov (offer-blind),orig,E4:M2:g1,E4:M2:g1,True,50.177520751953125,1.0
+E4g1,surplus,T3,Markov (offer-blind),stage0,E4:M2:g1,E4:M2:g1,True,57.6060791015625,1.0
+E4g1,sen,T3,Markov (offer-blind),stage0,E4:M2:g1,E4:M2:g1,True,52.825958251953125,1.0
+E4g1,surplus,T3,Markov (offer-blind),stage1,E4:M2:g1,E4:M2:g1,True,57.0367431640625,1.0
+E4g1,sen,T3,Markov (offer-blind),stage1,E4:M2:g1,E4:M2:g1,True,51.997100830078125,1.0
+E4g1,surplus,T3,Markov (offer-blind),stage2,E4:M2:g1,E4:M2:g1,True,61.5787353515625,1.0
+E4g1,sen,T3,Markov (offer-blind),stage2,E4:M2:g1,E4:M2:g1,True,54.585418701171875,1.0

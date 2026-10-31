@@ -1,0 +1,53 @@
+threshold,menu,regime,model,human_best,pick,correct,regret_pct
+0.25,E2,T1,GRU clone (last ckpt),Interp,Interp,True,0.0
+0.25,E2,T1,GRU clone (offer-shuffled control),Interp,Interp,True,0.0
+0.25,E2,T1,GRU clone (paper-rule select),Interp,Interp,True,0.0
+0.25,E2,T1,GRU clone (val-NLL select),Interp,Interp,True,0.0
+0.25,E2,T1,Gradient boosting,Interp,Interp,True,0.0
+0.25,E2,T1,Markov (offer-blind),Interp,Interp,True,0.0
+0.25,E2,T1,Null (marginal),Interp,M1,False,-3.29916512431785
+0.25,E2,T1,Structural MNL,Interp,Interp,True,0.0
+0.25,E2,T0,Published clones (BC1),Interp,Interp,True,0.0
+0.25,E3,T1,GRU clone (last ckpt),Interp,Interp,True,0.0
+0.25,E3,T1,GRU clone (offer-shuffled control),Interp,Interp,True,0.0
+0.25,E3,T1,GRU clone (paper-rule select),Interp,Interp,True,0.0
+0.25,E3,T1,GRU clone (val-NLL select),Interp,Interp,True,0.0
+0.25,E3,T1,Gradient boosting,Interp,Interp,True,0.0
+0.25,E3,T1,Markov (offer-blind),Interp,Interp,True,0.0
+0.25,E3,T1,Null (marginal),Interp,Interp,True,0.0
+0.25,E3,T1,Structural MNL,Interp,Interp,True,0.0
+0.25,E3,T2,GRU clone (last ckpt),Interp,Interp,True,0.0
+0.25,E3,T2,GRU clone (offer-shuffled control),Interp,Interp,True,0.0
+0.25,E3,T2,GRU clone (paper-rule select),Interp,Interp,True,0.0
+0.25,E3,T2,GRU clone (val-NLL select),Interp,Interp,True,0.0
+0.25,E3,T2,Gradient boosting,Interp,Interp,True,0.0
+0.25,E3,T2,Markov (offer-blind),Interp,Interp,True,0.0
+0.25,E3,T2,Null (marginal),Interp,Interp,True,0.0
+0.25,E3,T2,Structural MNL,Interp,Interp,True,0.0
+0.25,E3,T2pub,Published clones (BC2),Interp,Interp,True,0.0
+0.3,E2,T1,GRU clone (last ckpt),M1,M1,True,0.0
+0.3,E2,T1,GRU clone (offer-shuffled control),M1,Interp,False,3.1937965039188754
+0.3,E2,T1,GRU clone (paper-rule select),M1,M1,True,0.0
+0.3,E2,T1,GRU clone (val-NLL select),M1,M1,True,0.0
+0.3,E2,T1,Gradient boosting,M1,M1,True,0.0
+0.3,E2,T1,Markov (offer-blind),M1,Interp,False,3.1937965039188754
+0.3,E2,T1,Null (marginal),M1,M1,True,0.0
+0.3,E2,T1,Structural MNL,M1,M1,True,0.0
+0.3,E2,T0,Published clones (BC1),M1,M1,True,0.0
+0.3,E3,T1,GRU clone (last ckpt),M2,Interp,False,11.655035592526119
+0.3,E3,T1,GRU clone (offer-shuffled control),M2,Interp,False,11.655035592526119
+0.3,E3,T1,GRU clone (paper-rule select),M2,Interp,False,11.655035592526119
+0.3,E3,T1,GRU clone (val-NLL select),M2,Interp,False,11.655035592526119
+0.3,E3,T1,Gradient boosting,M2,Interp,False,11.655035592526119
+0.3,E3,T1,Markov (offer-blind),M2,Interp,False,11.655035592526119
+0.3,E3,T1,Null (marginal),M2,Interp,False,11.655035592526119
+0.3,E3,T1,Structural MNL,M2,Interp,False,11.655035592526119
+0.3,E3,T2,GRU clone (last ckpt),M2,Interp,False,11.655035592526119
+0.3,E3,T2,GRU clone (offer-shuffled control),M2,Interp,False,11.655035592526119
+0.3,E3,T2,GRU clone (paper-rule select),M2,Interp,False,11.655035592526119
+0.3,E3,T2,GRU clone (val-NLL select),M2,Interp,False,11.655035592526119
+0.3,E3,T2,Gradient boosting,M2,M2,True,0.0
+0.3,E3,T2,Markov (offer-blind),M2,Interp,False,11.655035592526119
+0.3,E3,T2,Null (marginal),M2,Interp,False,11.655035592526119
+0.3,E3,T2,Structural MNL,M2,Interp,False,11.655035592526119
+0.3,E3,T2pub,Published clones (BC2),M2,Interp,False,11.655035592526119

@@ -1,0 +1,25 @@
+menu,crit,model,uniform,midpoint,same
+E2,surplus,Structural MNL,E2:M1,E2:M1,True
+E2,sen,Structural MNL,E2:Interp,E2:Interp,True
+E2,surplus,Gradient boosting,E2:M1,E2:M1,True
+E2,sen,Gradient boosting,E2:M1,E2:M1,True
+E2,surplus,GRU clone (val-NLL select),E2:M1,E2:M1,True
+E2,sen,GRU clone (val-NLL select),E2:M1,E2:M1,True
+E2,surplus,GRU clone (paper-rule select),E2:M1,E2:M1,True
+E2,sen,GRU clone (paper-rule select),E2:M1,E2:M1,True
+E3,surplus,Structural MNL,E3:Interp,E3:M2,False
+E3,sen,Structural MNL,E3:Interp,E3:Interp,True
+E3,surplus,Gradient boosting,E3:M2,E3:M2,True
+E3,sen,Gradient boosting,E3:Interp,E3:M2,False
+E3,surplus,GRU clone (val-NLL select),E3:M2,E3:M2,True
+E3,sen,GRU clone (val-NLL select),E3:Interp,E3:Interp,True
+E3,surplus,GRU clone (paper-rule select),E3:M2,E3:M2,True
+E3,sen,GRU clone (paper-rule select),E3:Interp,E3:Interp,True
+E4g1,surplus,Structural MNL,E4:M2:g1,E4:M2:g1,True
+E4g1,sen,Structural MNL,E4:M2:g1,E4:M2:g1,True
+E4g1,surplus,Gradient boosting,E4:M2:g1,E4:M2:g1,True
+E4g1,sen,Gradient boosting,E4:M2:g1,E4:M2:g1,True
+E4g1,surplus,GRU clone (val-NLL select),E4:M2:g1,E4:M2:g1,True
+E4g1,sen,GRU clone (val-NLL select),E4:M2:g1,E4:M2:g1,True
+E4g1,surplus,GRU clone (paper-rule select),E4:M2:g1,E4:M2:g1,True
+E4g1,sen,GRU clone (paper-rule select),E4:M2:g1,E4:M2:g1,True

@@ -1,0 +1,74 @@
+{
+ "scheme": {
+  "Held-out mechanism": {
+   "abs_rel": 6.9,
+   "bias": -0.5
+  },
+  "Random split (CV)": {
+   "abs_rel": 4.8,
+   "bias": 0.1
+  },
+  "Temporal (E1 only)": {
+   "abs_rel": 6.8,
+   "bias": -6.8
+  },
+  "Temporal (latest)": {
+   "abs_rel": 6.0,
+   "bias": -4.6
+  }
+ },
+ "h1_T1_2.55": [
+  29,
+  -0.653,
+  0.0001
+ ],
+ "h1_T1_2.6": [
+  36,
+  -0.367,
+  0.0279
+ ],
+ "h1_T1_2.65": [
+  37,
+  -0.259,
+  0.1222
+ ],
+ "h1_T2_2.55": [
+  36,
+  0.169,
+  0.3249
+ ],
+ "h1_T2_2.6": [
+  40,
+  0.107,
+  0.5113
+ ],
+ "h1_T2_2.65": [
+  40,
+  0.107,
+  0.5113
+ ],
+ "val_vs_target_nll_rho": 0.98,
+ "prior_score_vs_mae": 0.641,
+ "prior_score_vs_bias": -0.604,
+ "heldout_nll": {
+  "Null (marginal)": 2.683,
+  "Markov (offer-blind)": 2.265,
+  "Structural MNL": 2.294,
+  "Gradient boosting": 2.083,
+  "GRU clone (val-NLL select)": 2.216,
+  "GRU clone (paper-rule select)": 2.239,
+  "GRU clone (last ckpt)": 2.254,
+  "GRU clone (offer-shuffled control)": 2.72
+ },
+ "ranksum_E2:M1_vs_E2:Interp": 0.3734,
+ "ranksum_E3:M2_vs_E3:Interp": 0.0188,
+ "ranksum_E2:Interp_vs_E3:Interp": 0.5348,
+ "ranksum_E1:Prop_vs_E2:Prop": 0.5412,
+ "reproduction_checks": {
+  "interp_rounded": 0.0010866162109266497,
+  "fixed_rounded": 0.0010971200620417676,
+  "interp_unrounded": 7.393178795288094,
+  "fixed_unrounded": 0.0010971200620417676,
+  "pool_update": 0.010002182330943217
+ }
+}

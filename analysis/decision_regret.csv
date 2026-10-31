@@ -1,0 +1,185 @@
+menu,objective,regime,model,pick,regret_pct,p_best_human
+E2,surplus,T1,GRU clone (last ckpt),M1,0.0,0.63625
+E2,surplus,T1,GRU clone (offer-shuffled control),Interp,3.1937965039188754,0.36375
+E2,surplus,T1,GRU clone (paper-rule select),M1,0.0,0.63625
+E2,surplus,T1,GRU clone (val-NLL select),M1,0.0,0.63625
+E2,surplus,T1,Gradient boosting,M1,0.0,0.63625
+E2,surplus,T1,Markov (offer-blind),Interp,3.1937965039188754,0.36375
+E2,surplus,T1,Null (marginal),M1,0.0,0.63625
+E2,surplus,T1,Structural MNL,M1,0.0,0.63625
+E2,surplus,T1,Ensemble pessimistic (min),M1,0.0,0.63625
+E2,surplus,T1,Ensemble mean,M1,0.0,0.63625
+E2,surplus,T0,Published clones (BC1),M1,0.0,0.63625
+E2,sen,T1,GRU clone (last ckpt),M1,8.168190525950509,0.1895
+E2,sen,T1,GRU clone (offer-shuffled control),Interp,0.0,0.8105
+E2,sen,T1,GRU clone (paper-rule select),M1,8.168190525950509,0.1895
+E2,sen,T1,GRU clone (val-NLL select),M1,8.168190525950509,0.1895
+E2,sen,T1,Gradient boosting,M1,8.168190525950509,0.1895
+E2,sen,T1,Markov (offer-blind),Interp,0.0,0.8105
+E2,sen,T1,Null (marginal),Interp,0.0,0.8105
+E2,sen,T1,Structural MNL,Interp,0.0,0.8105
+E2,sen,T1,Ensemble pessimistic (min),M1,8.168190525950509,0.1895
+E2,sen,T1,Ensemble mean,M1,8.168190525950509,0.1895
+E2,sen,T0,Published clones (BC1),M1,8.168190525950509,0.1895
+E3,surplus,T1,GRU clone (last ckpt),M2,0.0,0.94725
+E3,surplus,T1,GRU clone (offer-shuffled control),Interp,11.655035592526119,0.05275
+E3,surplus,T1,GRU clone (paper-rule select),M2,0.0,0.94725
+E3,surplus,T1,GRU clone (val-NLL select),M2,0.0,0.94725
+E3,surplus,T1,Gradient boosting,M2,0.0,0.94725
+E3,surplus,T1,Markov (offer-blind),Interp,11.655035592526119,0.05275
+E3,surplus,T1,Null (marginal),Interp,11.655035592526119,0.05275
+E3,surplus,T1,Structural MNL,M2,0.0,0.94725
+E3,surplus,T1,Ensemble pessimistic (min),M2,0.0,0.94725
+E3,surplus,T1,Ensemble mean,M2,0.0,0.94725
+E3,surplus,T2,GRU clone (last ckpt),M2,0.0,0.94725
+E3,surplus,T2,GRU clone (offer-shuffled control),Interp,11.655035592526119,0.05275
+E3,surplus,T2,GRU clone (paper-rule select),M2,0.0,0.94725
+E3,surplus,T2,GRU clone (val-NLL select),M2,0.0,0.94725
+E3,surplus,T2,Gradient boosting,M2,0.0,0.94725
+E3,surplus,T2,Markov (offer-blind),Interp,11.655035592526119,0.05275
+E3,surplus,T2,Null (marginal),Interp,11.655035592526119,0.05275
+E3,surplus,T2,Structural MNL,Interp,11.655035592526119,0.05275
+E3,surplus,T2,Ensemble pessimistic (min),M2,0.0,0.94725
+E3,surplus,T2,Ensemble mean,M2,0.0,0.94725
+E3,surplus,T2pub,Published clones (BC2),M2,0.0,0.94725
+E3,sen,T1,GRU clone (last ckpt),M2,2.1548755016396255,0.39525
+E3,sen,T1,GRU clone (offer-shuffled control),Interp,0.0,0.60475
+E3,sen,T1,GRU clone (paper-rule select),M2,2.1548755016396255,0.39525
+E3,sen,T1,GRU clone (val-NLL select),M2,2.1548755016396255,0.39525
+E3,sen,T1,Gradient boosting,Interp,0.0,0.60475
+E3,sen,T1,Markov (offer-blind),Interp,0.0,0.60475
+E3,sen,T1,Null (marginal),Interp,0.0,0.60475
+E3,sen,T1,Structural MNL,Interp,0.0,0.60475
+E3,sen,T1,Ensemble pessimistic (min),Interp,0.0,0.60475
+E3,sen,T1,Ensemble mean,Interp,0.0,0.60475
+E3,sen,T2,GRU clone (last ckpt),Interp,0.0,0.60475
+E3,sen,T2,GRU clone (offer-shuffled control),Interp,0.0,0.60475
+E3,sen,T2,GRU clone (paper-rule select),Interp,0.0,0.60475
+E3,sen,T2,GRU clone (val-NLL select),M2,2.1548755016396255,0.39525
+E3,sen,T2,Gradient boosting,Interp,0.0,0.60475
+E3,sen,T2,Markov (offer-blind),Interp,0.0,0.60475
+E3,sen,T2,Null (marginal),Interp,0.0,0.60475
+E3,sen,T2,Structural MNL,Interp,0.0,0.60475
+E3,sen,T2,Ensemble pessimistic (min),Interp,0.0,0.60475
+E3,sen,T2,Ensemble mean,Interp,0.0,0.60475
+E3,sen,T2pub,Published clones (BC2),M2,2.1548755016396255,0.39525
+E4g1,surplus,T1,GRU clone (last ckpt),M2,0.0,0.95975
+E4g1,surplus,T1,GRU clone (offer-shuffled control),Prop,14.552267322854009,0.04025
+E4g1,surplus,T1,GRU clone (paper-rule select),M2,0.0,0.95975
+E4g1,surplus,T1,GRU clone (val-NLL select),M2,0.0,0.95975
+E4g1,surplus,T1,Gradient boosting,M2,0.0,0.95975
+E4g1,surplus,T1,Markov (offer-blind),M2,0.0,0.95975
+E4g1,surplus,T1,Null (marginal),Prop,14.552267322854009,0.04025
+E4g1,surplus,T1,Structural MNL,M2,0.0,0.95975
+E4g1,surplus,T1,Ensemble pessimistic (min),M2,0.0,0.95975
+E4g1,surplus,T1,Ensemble mean,M2,0.0,0.95975
+E4g1,surplus,T2,GRU clone (last ckpt),M2,0.0,0.95975
+E4g1,surplus,T2,GRU clone (offer-shuffled control),Prop,14.552267322854009,0.04025
+E4g1,surplus,T2,GRU clone (paper-rule select),M2,0.0,0.95975
+E4g1,surplus,T2,GRU clone (val-NLL select),M2,0.0,0.95975
+E4g1,surplus,T2,Gradient boosting,M2,0.0,0.95975
+E4g1,surplus,T2,Markov (offer-blind),M2,0.0,0.95975
+E4g1,surplus,T2,Null (marginal),Prop,14.552267322854009,0.04025
+E4g1,surplus,T2,Structural MNL,M2,0.0,0.95975
+E4g1,surplus,T2,Ensemble pessimistic (min),M2,0.0,0.95975
+E4g1,surplus,T2,Ensemble mean,M2,0.0,0.95975
+E4g1,surplus,T3,GRU clone (last ckpt),M2,0.0,0.95975
+E4g1,surplus,T3,GRU clone (offer-shuffled control),Prop,14.552267322854009,0.04025
+E4g1,surplus,T3,GRU clone (paper-rule select),M2,0.0,0.95975
+E4g1,surplus,T3,GRU clone (val-NLL select),M2,0.0,0.95975
+E4g1,surplus,T3,Gradient boosting,M2,0.0,0.95975
+E4g1,surplus,T3,Markov (offer-blind),M2,0.0,0.95975
+E4g1,surplus,T3,Null (marginal),Prop,14.552267322854009,0.04025
+E4g1,surplus,T3,Structural MNL,M2,0.0,0.95975
+E4g1,surplus,T3,Ensemble pessimistic (min),M2,0.0,0.95975
+E4g1,surplus,T3,Ensemble mean,M2,0.0,0.95975
+E4g1,sen,T1,GRU clone (last ckpt),M2,0.0,0.93
+E4g1,sen,T1,GRU clone (offer-shuffled control),Prop,12.604088439089525,0.07
+E4g1,sen,T1,GRU clone (paper-rule select),M2,0.0,0.93
+E4g1,sen,T1,GRU clone (val-NLL select),M2,0.0,0.93
+E4g1,sen,T1,Gradient boosting,M2,0.0,0.93
+E4g1,sen,T1,Markov (offer-blind),M2,0.0,0.93
+E4g1,sen,T1,Null (marginal),Prop,12.604088439089525,0.07
+E4g1,sen,T1,Structural MNL,M2,0.0,0.93
+E4g1,sen,T1,Ensemble pessimistic (min),M2,0.0,0.93
+E4g1,sen,T1,Ensemble mean,M2,0.0,0.93
+E4g1,sen,T2,GRU clone (last ckpt),M2,0.0,0.93
+E4g1,sen,T2,GRU clone (offer-shuffled control),Prop,12.604088439089525,0.07
+E4g1,sen,T2,GRU clone (paper-rule select),M2,0.0,0.93
+E4g1,sen,T2,GRU clone (val-NLL select),M2,0.0,0.93
+E4g1,sen,T2,Gradient boosting,M2,0.0,0.93
+E4g1,sen,T2,Markov (offer-blind),M2,0.0,0.93
+E4g1,sen,T2,Null (marginal),Prop,12.604088439089525,0.07
+E4g1,sen,T2,Structural MNL,M2,0.0,0.93
+E4g1,sen,T2,Ensemble pessimistic (min),M2,0.0,0.93
+E4g1,sen,T2,Ensemble mean,M2,0.0,0.93
+E4g1,sen,T3,GRU clone (last ckpt),M2,0.0,0.93
+E4g1,sen,T3,GRU clone (offer-shuffled control),Prop,12.604088439089525,0.07
+E4g1,sen,T3,GRU clone (paper-rule select),M2,0.0,0.93
+E4g1,sen,T3,GRU clone (val-NLL select),M2,0.0,0.93
+E4g1,sen,T3,Gradient boosting,M2,0.0,0.93
+E4g1,sen,T3,Markov (offer-blind),M2,0.0,0.93
+E4g1,sen,T3,Null (marginal),Prop,12.604088439089525,0.07
+E4g1,sen,T3,Structural MNL,M2,0.0,0.93
+E4g1,sen,T3,Ensemble pessimistic (min),M2,0.0,0.93
+E4g1,sen,T3,Ensemble mean,M2,0.0,0.93
+E4g3,surplus,T1,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,surplus,T1,GRU clone (offer-shuffled control),Prop,49.5500760993718,0.0
+E4g3,surplus,T1,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,surplus,T1,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,surplus,T1,Gradient boosting,M2,0.0,1.0
+E4g3,surplus,T1,Markov (offer-blind),M2,0.0,1.0
+E4g3,surplus,T1,Null (marginal),Prop,49.5500760993718,0.0
+E4g3,surplus,T1,Structural MNL,M2,0.0,1.0
+E4g3,surplus,T1,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,surplus,T1,Ensemble mean,M2,0.0,1.0
+E4g3,surplus,T2,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,surplus,T2,GRU clone (offer-shuffled control),Prop,49.5500760993718,0.0
+E4g3,surplus,T2,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,surplus,T2,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,surplus,T2,Gradient boosting,M2,0.0,1.0
+E4g3,surplus,T2,Markov (offer-blind),M2,0.0,1.0
+E4g3,surplus,T2,Null (marginal),Prop,49.5500760993718,0.0
+E4g3,surplus,T2,Structural MNL,M2,0.0,1.0
+E4g3,surplus,T2,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,surplus,T2,Ensemble mean,M2,0.0,1.0
+E4g3,surplus,T3,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,surplus,T3,GRU clone (offer-shuffled control),Prop,49.5500760993718,0.0
+E4g3,surplus,T3,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,surplus,T3,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,surplus,T3,Gradient boosting,M2,0.0,1.0
+E4g3,surplus,T3,Markov (offer-blind),M2,0.0,1.0
+E4g3,surplus,T3,Null (marginal),Prop,49.5500760993718,0.0
+E4g3,surplus,T3,Structural MNL,M2,0.0,1.0
+E4g3,surplus,T3,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,surplus,T3,Ensemble mean,M2,0.0,1.0
+E4g3,sen,T1,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,sen,T1,GRU clone (offer-shuffled control),Prop,50.94075885718621,0.0
+E4g3,sen,T1,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,sen,T1,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,sen,T1,Gradient boosting,M2,0.0,1.0
+E4g3,sen,T1,Markov (offer-blind),M2,0.0,1.0
+E4g3,sen,T1,Null (marginal),Prop,50.94075885718621,0.0
+E4g3,sen,T1,Structural MNL,M2,0.0,1.0
+E4g3,sen,T1,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,sen,T1,Ensemble mean,M2,0.0,1.0
+E4g3,sen,T2,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,sen,T2,GRU clone (offer-shuffled control),Prop,50.94075885718621,0.0
+E4g3,sen,T2,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,sen,T2,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,sen,T2,Gradient boosting,M2,0.0,1.0
+E4g3,sen,T2,Markov (offer-blind),M2,0.0,1.0
+E4g3,sen,T2,Null (marginal),Prop,50.94075885718621,0.0
+E4g3,sen,T2,Structural MNL,M2,0.0,1.0
+E4g3,sen,T2,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,sen,T2,Ensemble mean,M2,0.0,1.0
+E4g3,sen,T3,GRU clone (last ckpt),M2,0.0,1.0
+E4g3,sen,T3,GRU clone (offer-shuffled control),Prop,50.94075885718621,0.0
+E4g3,sen,T3,GRU clone (paper-rule select),M2,0.0,1.0
+E4g3,sen,T3,GRU clone (val-NLL select),M2,0.0,1.0
+E4g3,sen,T3,Gradient boosting,M2,0.0,1.0
+E4g3,sen,T3,Markov (offer-blind),M2,0.0,1.0
+E4g3,sen,T3,Null (marginal),Prop,50.94075885718621,0.0
+E4g3,sen,T3,Structural MNL,M2,0.0,1.0
+E4g3,sen,T3,Ensemble pessimistic (min),M2,0.0,1.0
+E4g3,sen,T3,Ensemble mean,M2,0.0,1.0
