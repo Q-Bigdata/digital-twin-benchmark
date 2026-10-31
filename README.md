@@ -41,10 +41,16 @@ Original repository: https://github.com/google-deepmind/sustainable_behavior. It
 
 ## License and validation scope
 
-Study-specific code is released under the MIT License (see LICENSE). Original third-party data retain their CC-BY-4.0 terms and attribution (see THIRD_PARTY_NOTICES.md). Local analysis and figure regeneration were verified; PyTorch training was not independently rerun. No archival DOI is assigned.
+Study-specific code is released under the MIT License (see LICENSE). Original third-party data retain their CC-BY-4.0 terms and attribution (see THIRD_PARTY_NOTICES.md). Local analysis and figure regeneration were verified; PyTorch training was not independently rerun. Version v1.0.0 is archived at https://doi.org/10.5281/zenodo.23836433 (source commit 39390d77e6b495e2a78d9cb3d62a58b33545b0fd).
 
 ### Validation performed on 2026-10-31
 
 The default figure entry point completed successfully: 11 PDF and 11 PNG figures, 21 matching regenerated CSV tables and one numerically matching summary after field mapping. The data audit recovered 680 human games from 520 groups and 97,688 full player-rounds. The benchmark model files are unchanged. The manuscript reports the original Python 3.11/PyTorch 2.0/scikit-learn 1.3 environment; the local figure validation used Python 3.13 with the exact library versions in requirements-validated.txt. Full training and the original raw-CSV reconstruction were not run.
 
 Portability/integration corrections are confined to launch directories, a shared-session entry point, tuple-key JSON serialization, the masked-NLL field alias (same numeric value), and equivalent robustness-status labels. No model, seed, threshold or simulation-count changes were made. The regenerated robustness summary uses different column names and status labels; the numerical fields and 30 stability flags were checked against the supplied summary.
+
+## Cite the archived software
+
+Shi, T., Qian, H. & Tu, C. (2026). *Digital twin benchmark: research code* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.23836433
+
+The fixed v1.0.0 tag identifies the archived code; this README and CITATION.cff may subsequently record its assigned DOI without changing that tag.
