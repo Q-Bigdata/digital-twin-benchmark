@@ -1,56 +1,71 @@
 # Digital-twin benchmark
 
-Research code for *Behavioural fit does not certify institutional decisions made with simulated human groups* (Tianyu Shi, Hanqing Qian and Chengyi Tu).
+Can a simulator that predicts individual choices also identify the best rule for a group? This repository compares simulated and observed outcomes across 680 common-pool resource games played by 520 groups.
 
-This package reproduces the local analyses and six main plus five Extended Data figures from supplied benchmark outputs. It also includes the original training and simulation implementation. A successful figure run does not establish independent reproduction of neural-model training.
+Companion code for *Behavioural fit does not certify institutional decisions made with simulated human groups*.
 
-## Run figures and local analyses
+[Archived software (v1.0.0)](https://doi.org/10.5281/zenodo.23836433) · [Citation](CITATION.cff) · [License](LICENSE) · [Data attribution](THIRD_PARTY_NOTICES.md)
 
-Use Python 3.11 or later. Install `python -m pip install -r requirements.txt`, then run:
+## Reproduce the figures
 
-```sh
+Use Python 3.13 in a fresh virtual environment. If you already have a local copy, start with the installation command in the repository root. The figure pipeline uses the supplied simulation results and runs on a CPU.
+
+```bash
+git clone https://github.com/Q-Bigdata/digital-twin-benchmark.git
+cd digital-twin-benchmark
+python -m pip install -r requirements-validated.txt
 python run_figures.py
+python -m unittest discover -s tests -v
 ```
 
-Outputs are written to `output/reproduction/analysis2/` and `output/reproduction/figs2/`. The entry point runs the original analysis scripts in one shared namespace, as their interactive-kernel design requires. The source snapshots in `analysis/`, `analysis2/`, `remote_outputs/` and `stage/` remain unchanged. Files under `output/` are regenerated and are excluded from the proposed release.
+The pinned environment is in [requirements-validated.txt](requirements-validated.txt). For a separate environment with flexible versions, use [requirements.txt](requirements.txt).
 
-## Contents
+### Outputs
 
-- `stage/bench.py`, `stage/bench2.py`: original model fitting, simulation and revision analyses; compact stage inputs are alongside these scripts.
-- `stage/run_all.sh`, `stage/run2.sh`: sequential Bash launchers with portable working directories.
-- `analysis/`: supplied first-round derived tables.
-- `analysis2/`: supplied revised tables and summary snapshots.
-- `remote_outputs/`: supplied simulation arrays, summaries and calibration tables; original run logs are retained outside the release candidate.
-- `rev_load.py`, `rev_local.py`, `rev_res2.py`: data loading and local analyses.
-- `make_figs2.py`: revised manuscript figures.
-- `code_analysis.py`: historical first-round reconstruction from the original CSV and baseline run outputs; see the note below.
+All generated files are under `output/reproduction/`. The source data and reference tables stay in place.
 
-## Full training and simulation
+| Output | Contents |
+| --- | --- |
+| `figs2/Fig1_*` to `Fig6_*` | Six main figures in PDF and PNG |
+| `figs2/EDFig1_*` to `EDFig5_*` | Supplementary Figures 1–5 in PDF and PNG, using the archived filename prefix |
+| `analysis2/` | 21 regenerated CSV tables, two JSON summaries and the supplied `carry_forward_signed.csv` input for Figure 5 |
+| `run_timings.json` | Elapsed seconds for each step |
 
-Install `requirements-training.txt` in an appropriate PyTorch environment. From a Bash shell run `bash stage/run_all.sh`, then `bash stage/run2.sh`. The commands preserve the original model parameters and random seeds and run sequentially; runtime on one GPU differs from the original multi-GPU jobs. Python automatically uses CUDA when PyTorch detects it.
+The tests check the sample size, figure files and regenerated tables against the reference data. For the decision robustness summary, they compare the shared numeric fields, selected rules and stability flags across 30 model–menu–criterion combinations. The archive uses more detailed status labels.
 
-Neural checkpoints are not included. The baseline script creates them in `stage/out_surr/` and `stage/out_T*/`; the revision script reads these and writes `stage/out_revision/`. To reanalyse newly trained outputs, copy their files into the corresponding `analysis/` and `remote_outputs/` input structure first. The default figure entry point deliberately uses the supplied snapshots.
+## Analysis pipeline
 
-`code_analysis.py` additionally requires `sustainable_behavior.csv` and a legacy results tree containing `w/out_surr/` and `w/out_*/`. It is not part of the default snapshot-based figure run. Place or copy newly trained baseline outputs into that tree before invoking `python code_analysis.py <csv> <results_root>` in a separate workspace.
+1. [rev_load.py](rev_load.py) loads game arrays from [stage/](stage/) and baseline results from [analysis/](analysis/).
+2. [rev_local.py](rev_local.py) estimates uncertainty, compares rankings and evaluates behavioural controls.
+3. [rev_res2.py](rev_res2.py) uses [remote_outputs/](remote_outputs/) to assess decision robustness, calibration and surrogate fidelity.
+4. [make_figs2.py](make_figs2.py) plots the results. [run_figures.py](run_figures.py) runs these steps in a shared Python namespace.
 
-## Original data and attribution
+## Train and simulate models
 
-The original study is Koster, R. et al. *Deep reinforcement learning can promote sustainable human behaviour in a common-pool resource problem*. Nature Communications 16, 2824 (2025), https://doi.org/10.1038/s41467-025-58043-7.
+Training is optional and requires PyTorch and Bash. From the repository root, run the baseline models before the robustness analyses.
 
-Original repository: https://github.com/google-deepmind/sustainable_behavior. It provides the data-loading notebook. This benchmark contains compact transformed game arrays and derived tables; it does not contain the complete original CSV. Original dataset fields have been regrouped into games, and E4 outcomes are evaluated on the first 25 rounds. The original source's software uses Apache-2.0; its other materials use CC-BY-4.0. See THIRD_PARTY_NOTICES.md.
+```bash
+python -m pip install -r requirements-training.txt
+bash stage/run_all.sh
+bash stage/run2.sh
+```
 
-## License and validation scope
+[bench.py](stage/bench.py) writes checkpoints and results to `stage/out_surr/` and the regime-specific `stage/out_*/` directories. [bench2.py](stage/bench2.py) reads these checkpoints and writes to `stage/out_revision/`. Both scripts use CUDA when available. The figure pipeline continues to read the distributed snapshots unless you replace them in a separate working copy.
 
-Study-specific code is released under the MIT License (see LICENSE). Original third-party data retain their CC-BY-4.0 terms and attribution (see THIRD_PARTY_NOTICES.md). Local analysis and figure regeneration were verified; PyTorch training was not independently rerun. Version v1.0.0 is archived at https://doi.org/10.5281/zenodo.23836433 (source commit 39390d77e6b495e2a78d9cb3d62a58b33545b0fd).
+### Rebuild baseline tables from the original data
 
-### Validation performed on 2026-10-31
+[code_analysis.py](code_analysis.py) requires the original `sustainable_behavior.csv` and baseline outputs arranged under `RESULTS/w/out_surr/` and `RESULTS/w/out_*/`. Run it in a separate working directory because it writes `stage/` and `analysis/` relative to the current directory. Use `--no-figs` to skip the legacy plotting step.
 
-The default figure entry point completed successfully: 11 PDF and 11 PNG figures, 21 matching regenerated CSV tables and one numerically matching summary after field mapping. The data audit recovered 680 human games from 520 groups and 97,688 full player-rounds. The benchmark model files are unchanged. The manuscript reports the original Python 3.11/PyTorch 2.0/scikit-learn 1.3 environment; the local figure validation used Python 3.13 with the exact library versions in requirements-validated.txt. Full training and the original raw-CSV reconstruction were not run.
+```bash
+python /path/to/digital-twin-benchmark/code_analysis.py /path/to/sustainable_behavior.csv /path/to/RESULTS --no-figs
+```
 
-Portability/integration corrections are confined to launch directories, a shared-session entry point, tuple-key JSON serialization, the masked-NLL field alias (same numeric value), and equivalent robustness-status labels. No model, seed, threshold or simulation-count changes were made. The regenerated robustness summary uses different column names and status labels; the numerical fields and 30 stability flags were checked against the supplied summary.
+## Data and license
 
-## Cite the archived software
+The game arrays and derived tables use public data from [Koster et al. (2025)](https://doi.org/10.1038/s41467-025-58043-7). See the [original repository](https://github.com/google-deepmind/sustainable_behavior) for data access and the loading notebook. This repository includes transformed game arrays and derived results. Obtain the full CSV from the original data source and run the training scripts to generate neural checkpoints.
 
-Shi, T., Qian, H. & Tu, C. (2026). *Digital twin benchmark: research code* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.23836433
+The benchmark code uses the [MIT License](LICENSE). The original data retain their [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) terms. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and transformations.
 
-The fixed v1.0.0 tag identifies the archived code; this README and CITATION.cff may subsequently record its assigned DOI without changing that tag.
+## Cite the software
+
+Shi, T., Qian, H. & Tu, C. (2026). *Digital twin benchmark: research code* (v1.0.0). Zenodo. [doi:10.5281/zenodo.23836433](https://doi.org/10.5281/zenodo.23836433).

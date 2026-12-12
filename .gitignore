@@ -1,5 +1,14 @@
-output/
+# Local environments and caches
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Generated figures, model checkpoints and run logs
+output/
 stage/out*/
 *.log
